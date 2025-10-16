@@ -7,3 +7,4 @@ Este portfolio contiene la documentación técnica de **EduManage**, un sistema 
 - Dashboard interactivo
 - Configuración avanzada
 - Documentación completa
+- Punto 3
